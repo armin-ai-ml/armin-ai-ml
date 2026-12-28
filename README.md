@@ -64,9 +64,9 @@ Aspiring to build a career in Data Analytics, Artificial Intelligence, Machine L
 
 ## 📫 Connect With Me
 
-- Email: [](mailto\:arminkhareghat95@gmail.com)
-- GitHub:[](https://github.com/armin-ai-ml)
-- Linkedin: [](www\.linkedin.com/arminkhareghat)
+- Email: (mailto\:arminkhareghat95@gmail.com)
+- GitHub: (https://github.com/armin-ai-ml)
+- Linkedin: (www\.linkedin.com/arminkhareghat)
 
 ---
 
